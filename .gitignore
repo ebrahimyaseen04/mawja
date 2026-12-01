@@ -1,0 +1,24 @@
+# --- never upload: the app's signing key (whoever has it can publish fake updates) ---
+*.jks
+*.keystore
+*.p12
+signing.properties
+
+# --- installed packages and generated build folders (rebuilt by the .bat scripts) ---
+node_modules/
+mawja-android-v2/mawja-android/android/
+mawja-desktop/dist/
+local.properties
+
+# --- built apps: upload these to GitHub Releases instead ---
+*.apk
+*.aab
+*.exe
+*.blockmap
+*.msi
+*.zip
+
+# --- system files ---
+Thumbs.db
+desktop.ini
+.DS_Store

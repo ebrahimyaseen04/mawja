@@ -1,0 +1,13 @@
+<!-- Android TV (optional) — paste into android/app/src/main/AndroidManifest.xml after running "npx cap add android" -->
+
+<!-- 1) inside <manifest>, above <application>: -->
+<uses-feature android:name="android.software.leanback" android:required="false" />
+<uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+
+<!-- 2) add this attribute to the <application ...> tag: -->
+<!--    android:banner="@drawable/tv_banner"    -->
+
+<!-- 3) inside the main <activity>'s <intent-filter>, next to the LAUNCHER category: -->
+<category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+
+<!-- 4) copy resources/tv-banner.png to android/app/src/main/res/drawable/tv_banner.png -->

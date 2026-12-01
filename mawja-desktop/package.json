@@ -1,0 +1,35 @@
+{
+  "name": "mawja-desktop",
+  "productName": "Mawja",
+  "version": "2.6.1",
+  "description": "Mawja IPTV player for Windows",
+  "main": "main.js",
+  "author": "Mawja",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis portable"
+  },
+  "devDependencies": {
+    "electron": "latest",
+    "electron-builder": "latest"
+  },
+  "build": {
+    "appId": "com.mawja.desktop",
+    "productName": "Mawja",
+    "files": ["main.js", "preload.js", "app/**/*"],
+    "directories": { "output": "dist", "buildResources": "build" },
+    "win": {
+      "icon": "build/icon.png",
+      "target": ["nsis", "portable"]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Mawja",
+      "artifactName": "Mawja-Setup-${version}.${ext}"
+    },
+    "portable": { "artifactName": "Mawja-Portable-${version}.${ext}" }
+  }
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>تنزيل Mawja</title>
+<meta name="theme-color" content="#15100d">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#15100d;--panel:#1e1713;--panel2:#271e19;--line:#3a2e27;--ink:#f3e9dc;--mute:#a8978a;--hot:#ff4f2e;--bone:#efe3d1;--onbone:#1a1310}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'Readex Pro',system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:980px;margin:0 auto;padding:28px 20px 60px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:26px}
+.logo svg{width:40px;height:24px}
+.ver{font-size:14px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.hero{position:relative;margin:34px 0 30px;padding:38px 30px;border-radius:26px;overflow:hidden;background:linear-gradient(135deg,#3a160d,#1e1713 60%)}
+.hero:after{content:"";position:absolute;inset:auto -60px -90px auto;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(255,79,46,.35),transparent 65%)}
+.hero h1{margin:0 0 10px;font-size:clamp(28px,5vw,44px);line-height:1.2}
+.hero p{margin:0;color:var(--mute);font-size:17px;max-width:560px;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.card.me{border-color:var(--hot);box-shadow:0 0 0 1px var(--hot)}
+.ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--panel2)}
+.ic svg{width:28px;height:28px;stroke:var(--hot);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h2{margin:0;font-size:21px}
+.card p{margin:0;color:var(--mute);line-height:1.65;font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 20px;border-radius:14px;background:var(--bone);color:var(--onbone);font-weight:600;font-size:16px;margin-top:auto}
+.btn.sec{background:var(--panel2);color:var(--ink)}
+.code{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--panel2);border-radius:14px;padding:12px 16px}
+.code b{font-size:30px;letter-spacing:4px;color:var(--hot);direction:ltr}
+.code small{color:var(--mute);font-size:13px}
+.url{direction:ltr;text-align:left;font-size:14px;color:var(--ink);background:var(--panel2);border-radius:10px;padding:8px 12px;word-break:break-all}
+ol{margin:0;padding-inline-start:20px;color:var(--mute);line-height:1.8;font-size:14px}
+.tag{font-size:12px;color:var(--hot);font-weight:600}
+footer{margin-top:40px;color:var(--mute);font-size:13px;text-align:center;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <header>
+  <div class="logo"><svg viewBox="0 0 40 24"><path d="M2 14c4-10 8-10 12 0s8 10 12 0 8-10 12 0" fill="none" stroke="#ff4f2e" stroke-width="4" stroke-linecap="round"/></svg>Mawja</div>
+  <span class="ver" id="ver">الإصدار 2.6</span>
+ </header>
+
+ <section class="hero">
+  <h1>شغّل اشتراكك على كل أجهزتك</h1>
+  <p>مشغّل IPTV بتصميم مختلف، بيدعم Xtream Codes وروابط M3U، مع بث مباشر وأفلام ومسلسلات. اختار جهازك ونزّل التطبيق.</p>
+ </section>
+
+ <div class="grid">
+  <div class="card" data-os="android">
+   <div class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div>
+   <div class="tag" hidden>جهازك</div>
+   <h2>الجوال (أندرويد)</h2>
+   <p>نزّل الملف وافتحه. إذا طلب منك السماح بالتثبيت من مصادر غير معروفة، وافق. التحديثات الجاية بتوصلك من داخل التطبيق.</p>
+   <a class="btn" href="Mawja.apk" download>تنزيل Mawja.apk</a>
+  </div>
+
+  <div class="card" data-os="tv">
+   <div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+   <h2>الشاشة (Android TV / Fire TV)</h2>
+   <p>نزّل تطبيق <b>Downloader</b> على الشاشة، واكتب الكود:</p>
+   <div class="code"><b id="code">8732120</b><small>كود Downloader</small></div>
+   <p>أو اكتب الرابط:</p>
+   <div class="url">mawja-tv.netlify.app/tv</div>
+  </div>
+
+  <div class="card" data-os="win">
+   <div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M2 14h20M9 21h6"/></svg></div>
+   <h2>الحاسوب (Windows)</h2>
+   <p>نزّل برنامج التثبيت وشغّله. إذا طلعلك تحذير Windows، اضغط <b>More info</b> ثم <b>Run anyway</b>.</p>
+   <a class="btn" href="Mawja-Setup.exe" download>تنزيل للحاسوب</a>
+  </div>
+
+  <div class="card" data-os="ios">
+   <div class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4"/></svg></div>
+   <h2>الآيفون والآيباد</h2>
+   <p>افتح الموقع بـ <b>Safari</b>، اضغط زر المشاركة <b>⬆︎</b>، واختار <b>Add to Home Screen</b>. بيصير عندك Mawja كتطبيق على الشاشة الرئيسية.</p>
+   <a class="btn sec" href="./">افتح Mawja بالمتصفح</a>
+  </div>
+ </div>
+
+ <footer>Mawja مشغّل فقط، ولا يوفّر أي محتوى. أنت بتحتاج اشتراك خاص فيك.</footer>
+</div>
+<script>
+(function(){
+  var ua=navigator.userAgent||'';
+  var os=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&'ontouchend' in document)?'ios':/AFT|Android TV|BRAVIA|SMART-TV|GoogleTV/i.test(ua)?'tv':/Android/.test(ua)?'android':/Windows/.test(ua)?'win':'';
+  var c=os&&document.querySelector('[data-os="'+os+'"]');
+  if(c){c.classList.add('me');var t=c.querySelector('.tag');if(t)t.hidden=false;else{t=document.createElement('div');t.className='tag';t.textContent='جهازك';c.insertBefore(t,c.children[1])}c.parentNode.insertBefore(c,c.parentNode.firstChild)}
+  fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(v){if(v&&v.name)document.getElementById('ver').textContent='الإصدار '+v.name}).catch(function(){});
+})();
+</script>
+</body>
+</html>

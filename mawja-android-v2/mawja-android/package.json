@@ -1,0 +1,18 @@
+{
+  "name": "mawja",
+  "version": "1.6.0",
+  "private": true,
+  "description": "Mawja IPTV player \u2014 Android app (Capacitor)",
+  "scripts": {
+    "sync": "npx cap sync android",
+    "open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "latest",
+    "@capacitor/core": "latest",
+    "@capacitor/app": "latest"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "latest"
+  }
+}

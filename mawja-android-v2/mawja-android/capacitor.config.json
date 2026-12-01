@@ -1,0 +1,14 @@
+{
+  "appId": "com.mawja.player",
+  "appName": "Mawja",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
