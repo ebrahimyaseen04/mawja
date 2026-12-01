@@ -1,8 +1,11 @@
-﻿ملفات المشروع - لا تغيّر أسماء هاي المجلدات ولا تفصلهم عن بعض
-==============================================================
+Mawja project files
+===================
 
-mawja-android-v2\mawja-android\build-apk.bat  بيبني تطبيق الجوال والشاشة (Mawja.apk)
-mawja-desktop\build-exe.bat                    بيبني برنامج الحاسوب
-mawja-web\mawja-web                            ملفات الموقع - هاد المجلد اللي بترفعه على Netlify
+See README.md for the full guide.
 
-بعد كل بناء، الملفات الجديدة بتنحط لحالها بمجلد mawja-web\mawja-web، وبعدها بترفعه على Netlify.
+mawja-android-v2\mawja-android\build-apk.bat   builds the phone + TV app (Mawja.apk)
+mawja-desktop\build-exe.bat                     builds the Windows app
+mawja-web\mawja-web                             the website: this is the folder you upload to Netlify
+
+Keep these three folders together and don't rename them: the build scripts find each other by these paths.
+After every build the new files are copied into mawja-web\mawja-web automatically.

@@ -1,7 +1,7 @@
 {
-  "name": "موجة — مشغّل IPTV",
-  "short_name": "موجة",
-  "description": "مشغّل لاشتراكات IPTV: بث مباشر وأفلام ومسلسلات",
+  "name": "Mawja — IPTV player",
+  "short_name": "Mawja",
+  "description": "IPTV player for your own subscription: live TV, movies and series",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
